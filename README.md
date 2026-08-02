@@ -19,7 +19,7 @@ The titles of the best practices are available as checklists under their categor
 
 # Package Recommendations
 
-- 1.4 [Zod](https://zod.dev/)
+- 1.4 [Convict](https://github.com/mozilla/node-convict), [env-var](https://github.com/evanshortiss/env-var) or [Zod](https://zod.dev/)
 - 1.5 [NestJS](https://nestjs.com/), [Express](https://expressjs.com/), [Koa](https://koajs.com/) or [Fastify](https://fastify.dev/)
 - 2.7 [Pino](https://getpino.io/#/) or [Winston](https://github.com/winstonjs/winston)
 - 2.11 [Ajv](https://ajv.js.org/), [Zod](https://zod.dev/) or [TypeBox](https://sinclairzx81.github.io/typebox/)
@@ -46,7 +46,7 @@ The titles of the best practices are available as checklists under their categor
 - 6.14 Firewall or [ELB](https://aws.amazon.com/elasticloadbalancing/)
 - 6.26 [npm-outdated](https://docs.npmjs.com/cli/v8/commands/npm-outdated) or [npm-check-updates](https://www.npmjs.com/package/npm-check-updates)
 
-# [Node.js Best Practices (July 2024)](https://github.com/goldbergyoni/nodebestpractices)
+# [Node.js Best Practices](https://github.com/goldbergyoni/nodebestpractices)
 
 ## [1. Project Architecture Practices](https://github.com/goldbergyoni/nodebestpractices#1-project-architecture-practices)
 
